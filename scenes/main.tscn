@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cy02uu57sroqr"]
+
+[ext_resource type="Texture2D" uid="uid://bwfv11stvhjl4" path="res://flappy_bird_assets/bg.png" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://c47rpasm0tjg1" path="res://main.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dgwukq4wkt323" path="res://scenes/bird.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://ctiub5b5qtdfh" path="res://scenes/ground.tscn" id="4_jyhfs"]
+
+[node name="Main" type="Node" unique_id=245105279]
+script = ExtResource("1_sugp2")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1936010030]
+position = Vector2(432, 384)
+texture = ExtResource("1_o5qli")
+
+[node name="Bird" parent="." unique_id=1592117073 instance=ExtResource("3_jyhfs")]
+
+[node name="Ground" parent="." unique_id=971436102 instance=ExtResource("4_jyhfs")]
