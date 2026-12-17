@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bfnl0u07m77mi"]
+
+[ext_resource type="AudioStream" uid="uid://civl61j1x1rey" path="res://flappy_bird_assets/bgm.mp3" id="1_fvyft"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" unique_id=2014052063]
+stream = ExtResource("1_fvyft")
+volume_db = -15.0
+autoplay = true

@@ -31,8 +31,9 @@ func new_game():
 	generate_pipes()
 	$Bird.reset()
 	$UI/MessageLabel.show()
-	$Button.hide()
+	$UI/Button.hide()
 	$UI/ScoreLabel.text = str(score)
+	$UI/ColorRect.hide()
 
 func _input(event):
 	if game_over == false:
@@ -52,7 +53,6 @@ func start_game():
 	$Bird.flap()
 	$PipeTimer.start()
 	$Counter.start()
-	$Button.hide()
 						
 func _process(_delta: float) -> void:
 	if game_running:
@@ -86,8 +86,9 @@ func stop_game():
 	game_running = false
 	game_over = true
 	$Counter.stop()
-	$Button.show()
-
+	$UI/Button.show()
+	$UI/ColorRect.show()
+	
 func bird_hit():
 	$Bird.falling = true
 	stop_game()
