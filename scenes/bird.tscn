@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://xftuxgn4j2u" path="res://bird.gd" id="1_twsrt"]
 [ext_resource type="Texture2D" uid="uid://15divl1iivuy" path="res://flappy_bird_assets/bird1.png" id="2_b7mtg"]
 [ext_resource type="Texture2D" uid="uid://kues18hxqlyr" path="res://flappy_bird_assets/bird2.png" id="3_bdh3x"]
-[ext_resource type="Texture2D" uid="uid://dipqhhwiusu1k" path="res://flappy_bird_assets/bird3.png" id="4_jggmu"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hrcfq"]
 animations = [{
@@ -15,7 +14,7 @@ animations = [{
 "texture": ExtResource("3_bdh3x")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_jggmu")
+"texture": ExtResource("2_b7mtg")
 }],
 "loop": 1,
 "name": &"flying",
@@ -32,6 +31,7 @@ script = ExtResource("1_twsrt")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1438792056]
 sprite_frames = SubResource("SpriteFrames_hrcfq")
 animation = &"flying"
+frame_progress = 0.9099988
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=792280030]
 rotation = 1.5707964
